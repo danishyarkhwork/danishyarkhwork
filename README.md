@@ -7,12 +7,9 @@
     <img src="https://user-badge.committers.top/afghanistan_private/danishyarkhwork.svg" alt="committers.top badge">
   </a>
   <img src="https://komarev.com/ghpvc/?username=mastooraturkmen&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
-  <a href="https://www.linkedin.com/in/khalid-danishyar/">
-    <img src="https://img.shields.io/badge/-@khalid-danishyar?style=flat-square&amp;labelColor=0077B5&amp;logo=LinkedIn&amp;link=https://www.linkedin.com/in/khalid-danishyar/" alt="LinkedIn Badge">
-  </a>
 </div>
 
-Welcome to my GitHub! 👩‍💻 👋 Hello, I’m Khalid Danishyar, a Full Stack Web Developer and WordPress Expert with five years of commercial experience creating successful websites and web-based applications. 🎓 I graduated with a Bachelor of Computer Science (BCS) from Khurasan University in Jalalabad, Afghanistan, and currently, I’m pursuing my Master’s degree from Bakhtar University in Kabul. 💬 I am always available to discuss your project and see how I can help you achieve your goals. I look forward to hearing from you and helping you bring your web development projects to life. You can reach me here [Portfolio](https://khaliddanishyar.com/).
+I’m Khalid Danishyar, a Full Stack Web Developer and WordPress Expert with five years of commercial experience creating successful websites and web-based applications. 🎓 I graduated with a Bachelor of Computer Science (BCS) from Khurasan University in Jalalabad, Afghanistan, and currently, I’m pursuing my Master’s degree from Bakhtar University in Kabul. 💬 I am always available to discuss your project and see how I can help you achieve your goals. I look forward to hearing from you and helping you bring your web development projects to life. You can reach me here [Portfolio](https://khaliddanishyar.com/).
 
 Multi Tools: <a href="https://aslitools.com">https://aslitools.com</a><br />
 Jupyter NoteBook Tools: <a href="https://jupytools.com">https://jupytools.com</a><br />
